@@ -1,0 +1,11 @@
+connect.jsp
+build/
+dist/
+nbproject/private/
+*.log
+*.tmp
+*.class
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
